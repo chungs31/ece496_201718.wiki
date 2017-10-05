@@ -29,7 +29,6 @@ Do not dismiss the application. Set the goal; implementations, provide candidate
 
 # Second Meeting, September 20
 All members present.
-
 * machine leraning accelerator as a baseline
 * start looking at optimized ones
 * fully-connected and convolutional layers
@@ -37,14 +36,10 @@ All members present.
 * multipliers and an adder tree (that's what we are trying to achieve) and an accumulator
 * can try to build this and then see how it behaves -- sanity check and to make sure this works well
 
-
 * option 2: take somemthing that is advanced and then map that
 * LOOM - can try this
 * for fpgas; this bit serial stuff can be great/horrible
 * fpga has a lot of DSPs, but this might not be good with bit serial too...
-
-Steve Mann - HDR accelerator -- probably not going to do this
-
 * DaDianNao - fully connected layers and convolutional layers - multiple filters. 16 activations being broadcasted on the units each one has a different filter. convolution layers will have more than one filter. 256 of those underneath 
 
 * FCL every input activation is used (exactly once ) for every output activation
