@@ -3,23 +3,23 @@ All members present.
 
 * Can map existing design into FPGA
 * Goal: build an accelerator that supports some framework “well” 
-- 1st. correctly
-- Expect some ramp up time on cards
+    - 1st. correctly
+    - Expect some ramp up time on cards
 
 * Have some boards (or buy new ones)
 * FPGA accelerators on the cloud (Amazon)
-- Could be a good experience
-- Not guaranteed
-- No work done on FPGAs, but possibly Jason Anderson may have done something with FPGAs
+    - Could be a good experience
+    - Not guaranteed
+    - No work done on FPGAs, but possibly Jason Anderson may have done something with FPGAs
 * For the time being, pick a basic network: 
-- Lenet
-- Alexnet
-- Squeezenet
+    - Lenet
+    - Alexnet
+    - Squeezenet
 * Pick a design that works for all networks
 * Build a simple accelerator (one layer, with ALUs, get the output on the computer)
-- Load it to SRAM
-- Get the accelerator to load it
-- Save it to SRAM
+    - Load it to SRAM
+    - Get the accelerator to load it
+    - Save it to SRAM
 
 In regards to the papers:
 * Stripes-less complex
