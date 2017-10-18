@@ -80,3 +80,13 @@ aside: at the RELU layer, cut off all zeros
     - outperform the baseline design
     - regarding constraints, what are some you can suggest (currently have none)
 5. confirm the schedule
+
+# Fourth Capstone Meeting, October 18
+All meetings present
+
+SqueezeNet - 50x fewer parameters but matches AlexNet accuracy
+Pretrained caffemodel, solver.prototxt all there
+Pre-decode stuff from the desktop, and then send it to the FPGA and compare, see if that works
+
+start with 2 multipliers, then an adder tree,
+keep adding multipliers (just do the dot product)
