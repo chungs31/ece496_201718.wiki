@@ -82,11 +82,10 @@ aside: at the RELU layer, cut off all zeros
 5. confirm the schedule
 
 # Fourth Capstone Meeting, October 18
-All meetings present
+* All members present
 
-SqueezeNet - 50x fewer parameters but matches AlexNet accuracy
-Pretrained caffemodel, solver.prototxt all there
-Pre-decode stuff from the desktop, and then send it to the FPGA and compare, see if that works
+* SqueezeNet - 50x fewer parameters but matches AlexNet accuracy - wow it actually worked
+* Pre-decode stuff from the desktop, and then send it to the FPGA and compare, see if that works
 
-start with 2 multipliers, then an adder tree,
-keep adding multipliers (just do the dot product)
+* start with 2 multipliers, then an adder tree,
+* keep adding multipliers (just do the dot product)
