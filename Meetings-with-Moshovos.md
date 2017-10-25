@@ -90,7 +90,7 @@ aside: at the RELU layer, cut off all zeros
 * start with 2 multipliers, then an adder tree,
 * keep adding multipliers (just do the dot product)
 
-$ Fifth Capstone Meeting, October 25 
+# Fifth Capstone Meeting, October 25 
 All members present, day before Final Proposal is due
 
 Regarding splitting of tasks for accelerator implementation:
