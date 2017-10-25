@@ -89,3 +89,22 @@ aside: at the RELU layer, cut off all zeros
 
 * start with 2 multipliers, then an adder tree,
 * keep adding multipliers (just do the dot product)
+
+$ Fifth Capstone Meeting, October 25 
+All members present, day before Final Proposal is due
+
+Regarding splitting of tasks for accelerator implementation:
+* Would start by building the simplest thing: one term serial powers of 2 
+* Then try to expand into a bit parallel accelerator (mult and addition)
+* Then bit-pragmatic 
+
+There's a bunch of things within bit-pragmatic that are involved implementations by themselves, such as dealing with positive and negative numbers, the two-stage sifters. Stripes: don't have to deal with this, it's just precision
+
+1. One term (powers of two)
+2. Add more terms
+3. Lots of units horizontally, then vertically
+4. Sync
+
+Add that with the given hardware platform, might not be able to achieve our functional requirements but may be able to extrapolate our findings.
+
+Tip: Start with stripes first and then bit-pragmatic.
