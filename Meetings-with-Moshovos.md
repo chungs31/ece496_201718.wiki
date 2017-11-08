@@ -108,3 +108,7 @@ There's a bunch of things within bit-pragmatic that are involved implementations
 Add that with the given hardware platform, might not be able to achieve our functional requirements but may be able to extrapolate our findings.
 
 Tip: Start with stripes first and then bit-pragmatic.
+
+# Sixth Capstone Meeting, November 8th
+Hopefully by the December review, we have something to show
+Meeting again 22nd 
