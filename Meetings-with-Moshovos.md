@@ -112,3 +112,15 @@ Tip: Start with stripes first and then bit-pragmatic.
 # Sixth Capstone Meeting, November 8th
 Hopefully by the December review, we have something to show
 Meeting again 22nd 
+
+# Seventh Capstone Meeting, November 30th
+Re-run benchmark on a desktop/laptop
+Have to come up with the driver code for Caffe to send and receive from FPGA
+Have to write HLS code for general dimension MM
+
+Have CPU take the activation and weights to the FPGA
+
+For future:
+- Start looking at fixed point
+- Have the accelerator grab data on its own
+- Trying to use on-chip memory
