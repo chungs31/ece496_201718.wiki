@@ -124,3 +124,15 @@ For future:
 - Start looking at fixed point
 - Have the accelerator grab data on its own
 - Trying to use on-chip memory
+
+# Eighth Capstone Meeting, January 10
+
+CPU: doesn't know what an mm is
+With an accelerator you have larger primitives, and then reduction
+
+May want to do dot product and addition rather than GEMM
+
+Within a week or two, have a better idea of what we're talking about and get more work done 
+And then talk about what's feasible for the rest
+
+We bought a RPI to compete against the thing
