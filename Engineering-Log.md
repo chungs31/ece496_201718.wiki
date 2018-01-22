@@ -2,6 +2,6 @@
 ## Summary
 | Network        | Zedboard | RPI 3 |
 | ------------- |:-------------:| -----:|
-| SqueezeNet      | 0.0s | 0.0s |
+| SqueezeNet      | 2.099s | 1.214s |
 
 ## Logs
