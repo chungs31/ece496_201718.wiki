@@ -5,6 +5,8 @@
 | SqueezeNet v1.1      | 2.099s | 1.214s | 1.73 |
 
 ## Logs
+Classification benchmark of 5000 images was run using a pretrained SqueezeNet neural network on two different platforms. Results are shown below.
+
 **Zedboard**
 
 percentage of images classified as the topOne out of all classified images is ----- 48.94%
