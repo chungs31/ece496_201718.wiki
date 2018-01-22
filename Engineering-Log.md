@@ -5,3 +5,8 @@
 | SqueezeNet v1.1      | 2.099s | 1.214s | 1.73 |
 
 ## Logs
+**Zedboard**
+`REEEEEEEEEEEEEEEEEE`
+
+**RPI 3**
+`REEEEEEEEEEEEEEEEEEEEEEEEEEE`
