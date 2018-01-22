@@ -6,6 +6,7 @@
 
 ## Logs
 **Zedboard**
+
 percentage of images classified as the topOne out of all classified images is ----- 48.94%
 percentage of images classified as the topFive out of all classified images is ---- 63.14%
 average real time of classifying an image over 5000 images is ------------------------ 2.099 seconds
