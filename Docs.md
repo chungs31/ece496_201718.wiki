@@ -5,4 +5,4 @@
 3. Store bitstream as "xillydemo.bit"
 4. sudo reboot
 
-**absolutely do not modify boot.bin, devicetree.dtb, uImage**
+**!!! DO NOT modify boot.bin, devicetree.dtb, uImage !!!**
