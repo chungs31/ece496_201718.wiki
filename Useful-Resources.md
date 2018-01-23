@@ -4,3 +4,7 @@
 * [Xillybus FPGA designer’s guide](http://xillybus.com/downloads/doc/xillybus_fpga_api.pdf)
 
 [PROJECT PROPOSAL GUIDELINES](https://internal.ece.toronto.edu/ece496.1718/pages/guides/ProjectProposalGuidelines.pdf)
+
+### Classification execution sample copypasta
+./build/examples/cpp_classification/classification.bin ../SqueezeNet/SqueezeNet_v1.1/deploy.prototxt ../SqueezeNet/SqueezeNet_v1.1/squeezenet_v1.1.caffemodel data/ilsvrc12/imagenet_mean.binaryproto data/ilsvrc12/synset_words.txt examples/images/cat.jpg
+
