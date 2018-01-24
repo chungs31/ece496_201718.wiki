@@ -28,7 +28,7 @@ First layer is input -> sets shape of the input (cropping the image to a static 
 
 What are the layers in SqueezeNet doing (from top to bottom)
 
-*note each convolution seems to do an additional forward bias convolution even though we do not define a bias value
+*note each convolution seems to do an additional forward bias convolution even though we do not define a bias value (This might be the beta value in the convolutional layer, have to investigate this value.)
 
 input image
 
