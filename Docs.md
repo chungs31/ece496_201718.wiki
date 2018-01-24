@@ -32,14 +32,14 @@ What are the layers in SqueezeNet doing (from top to bottom)
 input image
 
 Layer 1
-Convolution / ReLU / Pooling (convolution -> add nonlinearity -> downsample)
+- Convolution / ReLU / Pooling (convolution -> add nonlinearity -> downsample)
 
 Layer 2
-Squeeze Conv/ReLU (same kernel size, but lower the depth of the output)
-Split image into 2 "blobs"
-- 1 blob does 1x1 expand Conv/ReLU (raising the depth of the output)
-- 1 blob does 3x3 (+1 padding) expand Conv/ReLU (raising the depth of the output)
-Concat the 2 blobs back into 1 blob (combines the depths)
+- Squeeze Conv/ReLU (same kernel size, but lower the depth of the output)
+- Split image into 2 "blobs"
+ - 1 blob does 1x1 expand Conv/ReLU (raising the depth of the output)
+ - 1 blob does 3x3 (+1 padding) expand Conv/ReLU (raising the depth of the output)
+- Concat the 2 blobs back into 1 blob (combines the depths)
 
 Layer 3
 Same as Layer 2
