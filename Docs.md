@@ -56,13 +56,13 @@ Layer 6
 - Same as Layer 2
 
 Layer 7
-- Same as Layer 3 without the Pool (I assume so SqueezeNet does not downsample too much such that the image is tiny)
+- Same as Layer 2
 
 Layer 8
 - Same as Layer 2
 
 Layer 9
-- Same as Layer 3 without the Pool (I assume so SqueezeNet does not downsample too much such that the image is tiny)
+- Same as Layer 2
 - Dropout (randomly drop units along with their connections. during training only)
 
 Layer 10
