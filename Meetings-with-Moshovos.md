@@ -136,3 +136,19 @@ Within a week or two, have a better idea of what we're talking about and get mor
 And then talk about what's feasible for the rest
 
 We bought a RPI to compete against the thing
+
+# Ninth Capstone Meeting, January 24
+filters are static - should not have to repeat loading/saving every time 
+computation has reuse in filters, weights... know the access pattern
+what is a nice way of exploiting reuse
+
+next question: what's a better way of doing this
+generally: might need to do tiling
+
+programming language HiLide (use for graphics cards)
+GPU programming: there is a scratch memory (not reactive, have to bring things there)  
+this programming language figures out how to perform the tiling  
+or rather, assists ability to check other tiling schemes quickly. Don't have to keep rewriting code when changing tiling scheme  
+
+expect a different meeting time  
+Send an email next Tuesday to verify meeting time  
