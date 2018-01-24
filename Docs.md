@@ -9,10 +9,10 @@
 
 ### Understanding convolution GEMM from deploy.txt
 
-First layer is input -> sets shape of the input (potentially cropping our actual image?)
+First layer is input -> sets shape of the input (cropping the image to a static size)
    input_param { shape: { dim: 10 dim: 3 dim: 227 dim: 227 } }
    shape(n, k, w, h)
-   - n (number) = batch size of the data
+   - n (number) = batch size of the data (sampling set from the training data for approximating the gradient)
    - k (channel) = channel size (for RGB, k = 3)
    - h (height)
    - w (width)
