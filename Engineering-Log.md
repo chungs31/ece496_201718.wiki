@@ -26,10 +26,10 @@ average sys time of classifying an image over 5000 images is -------------------
 
 # (2) First Successful FPGA Acceleration on all ConvLayers 2/7/2018
 
-0.2763 - "n02123045 tabby, tabby cat"
-0.2673 - "n02123159 tiger cat"
-0.1766 - "n02119789 kit fox, Vulpes macrotis"
-0.0827 - "n02124075 Egyptian cat"
-0.0777 - "n02085620 Chihuahua"
-10.73user 11.31system 0:25.32elapsed 
-87%CPU (0avgtext+0avgdata 917616maxresident)k
+0.2763 - "n02123045 tabby, tabby cat"  
+0.2673 - "n02123159 tiger cat"  
+0.1766 - "n02119789 kit fox, Vulpes macrotis"  
+0.0827 - "n02124075 Egyptian cat"  
+0.0777 - "n02085620 Chihuahua"  
+10.73user 11.31system 0:25.32elapsed   
+87%CPU (0avgtext+0avgdata 917616maxresident)k  
