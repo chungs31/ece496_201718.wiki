@@ -20,12 +20,12 @@ What could be improved:
 * use slides as aides: key words instead? Diagrams & graphics
 
 # Administrator feedback
-Content: good. Fairly technical but that's ok
-Use of time: 12m40s used.
-Visuals Clarity: cut down text (bullet points) on early slides.
-Visuals Organization: generic, but OK.
-Motivation: good.
-Delivery: Albert - casual. This is OK (way better than stiff). Seung Hun: pause between sentences/phrases. this was better later
-Flow: good pace and volume.
+Content: good. Fairly technical but that's ok  
+Use of time: 12m40s used.  
+Visuals Clarity: cut down text (bullet points) on early slides.  
+Visuals Organization: generic, but OK.  
+Motivation: good.  
+Delivery: Albert - casual. This is OK (way better than stiff). Seung Hun: pause between sentences/phrases. this was better later  
+Flow: good pace and volume.  
 
 need more diagrams early on. Watch level of technology - need to keep it written understanding of audience and make sure there aren't jumps in expected knowledge
